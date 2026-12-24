@@ -8,6 +8,7 @@ environment {
            
             steps {
                 echo 'building the application...'
+                  echo "version: ${NEW_VERSION}"
             }
         }
 
