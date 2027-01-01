@@ -44,13 +44,12 @@ pipeline {
             }
         }
 
-        stage("deploy") {
-            steps {
-                script {
-                    dockerLogin()
-                    dockerPush 'java-maven-app:5.0'
-                }
-            }
+       stage("deploy") {
+    	   steps {
+               script {
+                   gv.deployApp()
         }
+    }
+}
     }
 }
