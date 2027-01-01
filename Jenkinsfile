@@ -30,11 +30,7 @@ pipeline {
         stage("build jar") {
             steps {
                 script {
-<<<<<<< HEAD
 		    buildJar()
-=======
-                    buildJar()
->>>>>>> origin/jenkins-shared-lib
                 }
             }
         }
@@ -42,11 +38,8 @@ pipeline {
         stage("build image") {
             steps {
                 script {
-<<<<<<< HEAD
                     buildImage()
-=======
-                    buildImage 'java-maven-app:5.0'
->>>>>>> origin/jenkins-shared-lib
+
                 }
             }
         }
@@ -59,9 +52,5 @@ pipeline {
                 }
             }
         }
-<<<<<<< HEAD
     }
-=======
-    }   
->>>>>>> origin/jenkins-shared-lib
 }
