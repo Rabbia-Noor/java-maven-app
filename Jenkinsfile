@@ -1,4 +1,5 @@
 #!/usr/bin/env groovy
+
 @Library('jenkins-shared-library')
 def gv
 
@@ -29,7 +30,11 @@ pipeline {
         stage("build jar") {
             steps {
                 script {
+<<<<<<< HEAD
 		    buildJar()
+=======
+                    buildJar()
+>>>>>>> origin/jenkins-shared-lib
                 }
             }
         }
@@ -37,7 +42,11 @@ pipeline {
         stage("build image") {
             steps {
                 script {
+<<<<<<< HEAD
                     buildImage()
+=======
+                    buildImage 'java-maven-app:5.0'
+>>>>>>> origin/jenkins-shared-lib
                 }
             }
         }
@@ -45,9 +54,14 @@ pipeline {
         stage("deploy") {
             steps {
                 script {
-                    gv.deployApp()
+                    dockerLogin()
+                    dockerPush 'java-maven-app:5.0'
                 }
             }
         }
+<<<<<<< HEAD
     }
+=======
+    }   
+>>>>>>> origin/jenkins-shared-lib
 }
