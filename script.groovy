@@ -12,8 +12,8 @@ def deployApp() {
     }
 
     withCredentials([usernamePassword(credentialsId: 'nexus-docker-repo', passwordVariable: 'PASS', usernameVariable: 'USER')]) {
-        sh 'echo "$PASS" | docker login -u "$USER" --password-stdin 192.168.0.102:8007'
-        sh 'docker push 192.168.0.102:8007/java-maven-app:2.0'
+        sh 'echo "$PASS" | docker login -u "$USER" --password-stdin 192.168.0.103:8007'
+        sh 'docker push 192.168.0.103:8007/java-maven-app:2.0'
     }
 }
 
