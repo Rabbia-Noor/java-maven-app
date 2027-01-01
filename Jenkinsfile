@@ -47,7 +47,8 @@ pipeline {
        stage("deploy") {
     	   steps {
                script {
-                   gv.deployApp()
+                   dockerLogin()
+                   dockerPush 'java-maven-app:5.0'
         }
     }
 }
